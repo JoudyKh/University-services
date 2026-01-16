@@ -1,0 +1,127 @@
+.input_c {
+  border: solid 2px #00725e;
+  border-radius: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-right: 18px;
+  margin-top: 12px;
+  width: 100%;
+  text-align: end;
+  font-size: large;
+  background-color: #eeee;
+}
+
+.btn {
+  border-radius: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 18px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  --tw-gradient-from: #7db2db var(--tw-gradient-from-position);
+  --tw-gradient-to: #7b8fc0 var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+ol {
+  list-style-type: decimal;
+  direction: rtl;
+}
+
+.mid {
+  background-color: gray;
+  direction: rtl;
+}
+.middd {
+  background-color: #00725e;
+  width: 90%;
+  direction: ltr;
+}
+ul a li.active {
+  color: white !important;
+  background-color: #325dde;
+}
+table,
+tr {
+  border: 2px solid #1694ca;
+  border-collapse: none;
+  border-bottom: 2px solid #1694ca;
+}
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background-color: #1694ca;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: -250px;
+  transition: left 0.3s ease;
+  
+ 
+}
+
+/* Show the sidebar when the sidebar-open class is applied */
+.sidebar-open {
+  left: 0;
+}
+
+/* Style the sidebar navigation list */
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  
+}
+
+/* Style the sidebar navigation items */
+.sidebar ul li {
+  margin-bottom: 10px;
+  background-color: white;
+  border-radius: 10px solid black;
+  
+}
+.sidebar ul li:hover {
+  
+  background-color: #1694ca;
+  
+  
+  
+}
+
+/* Style the sidebar navigation links */
+.sidebar ul li a {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  padding: 5px;
+  
+}
+
+/* Style the content container */
+.content {
+  margin-left: 200px; /* Same width as the sidebar */
+  padding: 20px;
+}
+
+/* Style the heading in the content area */
+.content h1 {
+  color: #333;
+}
+
+/* Style the paragraph in the content area */
+.content p {
+  color: #666;
+}
+
+.alert {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 10px;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  margin-top: 5px; /* add some spacing between alert messages */
+}
